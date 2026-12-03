@@ -1,5 +1,5 @@
 [versions]
-agp = "9.5.2"
+agp = "9.5.3"
 kotlin = "2.4.21"
 # Compose 1.12. The next BOM (2026.11.01, Compose 1.13) needs compileSdk 37.1.
 compose-bom = "2026.09.00"
@@ -14,7 +14,7 @@ serialization = "1.13.0"
 okhttp = "5.5.1"
 # The map: MapLibre Native, the OpenGL ES build (the default build draws with Vulkan, which old
 # devices lack). No Google Play services.
-maplibre = "13.7.1"
+maplibre = "13.8.0"
 # Android Auto: the Car App Library of AndroidX (templates and the map's surface). It needs no
 # Google Play services in the application; Android Auto itself is the host.
 car-app = "1.7.0"
