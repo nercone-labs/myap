@@ -1,0 +1,9 @@
+# OSV-Scanner: read by the test-osv job of nercone-dev/workflows' test.yml.
+
+# The advisory is about the crate `routing` on crates.io, which was renamed
+# to `sn_routing`. The `routing` in Cargo.lock is this workspace's own crate
+# (crates/routing), which has no source on crates.io; the scanner matches it by
+# name only.
+[[IgnoredVulns]]
+id = "RUSTSEC-2020-0076"
+reason = "Matches crates/routing of this workspace by name; the advisory is about the crates.io crate of that name."

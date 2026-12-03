@@ -24,6 +24,7 @@ edition = "2024"
 authors = ["nercone <nercone@nercone.dev>"]
 repository = "https://github.com/nercone-labs/myap"
 license = "MIT"
+publish = false
 
 [workspace.dependencies]
 geo = { path = "crates/geo" }
