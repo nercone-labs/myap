@@ -43,7 +43,7 @@ myap = { path = "crates/myap" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 # zlib (the compression of OpenStreetMap PBF blobs), in pure Rust.
-miniz_oxide = "0.8"
+miniz_oxide = "0.9"
 jni-sys = "0.4"
 lexopt = "0.3"
 
