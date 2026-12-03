@@ -675,7 +675,21 @@ settings do not allow. Six problems were confirmed or found plausible, and fixed
 
 ## Continuous integration
 
-The workflows are those of the family (`test.yml` on every push and pull request; `release.yml` on
-a tag `vMAJOR.MINOR.PATCH`), with Gradle run through `.github/scripts/gradle.sh`, which retries only
-when a dependency repository could not be reached. Every dependency of Gradle is pinned by its
-SHA-256 in `gradle/verification-metadata.xml`.
+The workflows are callers of the shared workflows of
+[nercone-dev/workflows](https://github.com/nercone-dev/workflows), like those of the other
+applications of nercone-labs. `test.yml` runs on every push to `main` and every pull request:
+`cargo fmt`, `cargo clippy` with warnings denied and `cargo test` over the workspace, and the
+Android build and unit tests (`:app:testDebugUnitTest :app:assembleRelease`). `release.yml` runs
+for a tag `vMAJOR.MINOR.PATCH` that is pushed or a GitHub release that is published: it runs
+`test.yml`, writes the version into `Cargo.toml` and `app/build.gradle.kts` (`versionCode` is
+`MAJOR * 10000 + MINOR * 100 + PATCH`), builds the release APK, signs it and attaches it with
+`SHA256SUMS` to the release. The signing key comes from the secrets `ANDROID_KEYSTORE_BASE64`,
+`ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` and `ANDROID_KEY_PASSWORD`. Without
+the keystore the release fails rather than publish an unsigned APK.
+
+Gradle runs through the shared action `actions/gradle`, which runs it again (up to three times)
+when it failed only because a dependency repository could not be reached; why, and what was set
+aside, is in nercone-dev/workflows' `.docs/design.md`.
+
+Every dependency of Gradle is pinned by its SHA-256 in
+`gradle/verification-metadata.xml`.
