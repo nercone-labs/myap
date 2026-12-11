@@ -54,6 +54,7 @@ val abis = providers.gradleProperty("engine.abis").orNull?.split(',')?.map { it.
 android {
     namespace = "dev.nercone.myap"
     compileSdk = 37
+    compileSdkMinor = 1
     ndkVersion = "30.0.16248370"
 
     defaultConfig {
