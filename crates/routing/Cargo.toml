@@ -3,6 +3,7 @@ name = "routing"
 description = "The model of routes shared by every router: requests, routes, legs, steps and maneuvers"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

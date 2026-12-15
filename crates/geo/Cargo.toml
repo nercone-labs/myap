@@ -3,6 +3,7 @@ name = "geo"
 description = "Geometry on the Earth: coordinates, distances, bearings, bounds, lines along a route, encoded polylines and Web Mercator tiles"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

@@ -21,6 +21,7 @@ members = [
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.88"
 authors = ["nercone <nercone@nercone.dev>"]
 repository = "https://github.com/nercone-labs/myap"
 license = "MIT"

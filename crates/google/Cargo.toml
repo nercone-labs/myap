@@ -3,6 +3,7 @@ name = "google"
 description = "A client of the keyless web endpoints of Google Maps: suggestions, search, directions and map tiles"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

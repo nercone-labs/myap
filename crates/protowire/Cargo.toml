@@ -3,6 +3,7 @@ name = "protowire"
 description = "A reader of the Protocol Buffers wire format, without schemas or generated code"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

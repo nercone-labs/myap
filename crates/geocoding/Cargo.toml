@@ -3,6 +3,7 @@ name = "geocoding"
 description = "Places and their search: the model of a place, and clients of the Photon and Nominatim geocoders of OpenStreetMap data"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

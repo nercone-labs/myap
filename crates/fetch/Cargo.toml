@@ -3,6 +3,7 @@ name = "fetch"
 description = "HTTP requests and responses as values, for code that decides what to fetch but leaves the fetching to its host"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

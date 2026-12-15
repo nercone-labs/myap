@@ -3,6 +3,7 @@ name = "traffic"
 description = "Live traffic as values: the speed of roads and the incidents on them, and the client of HERE Traffic API v7"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

@@ -3,6 +3,7 @@ name = "myap-ffi"
 description = "The C interface of the Myap core, and its Java Native Interface for Android and desktop JVMs"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

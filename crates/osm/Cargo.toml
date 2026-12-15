@@ -3,6 +3,7 @@ name = "osm"
 description = "OpenStreetMap data: nodes, ways and relations, read from PBF files and from the JSON of the Overpass API"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

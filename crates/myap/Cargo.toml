@@ -3,6 +3,7 @@ name = "myap"
 description = "The core of Myap: search, routing on every router, navigation, offline regions, map styles and the control of what is shared with Google"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

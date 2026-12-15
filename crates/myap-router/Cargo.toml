@@ -3,6 +3,7 @@ name = "myap-router"
 description = "Myap Router: an offline router on OpenStreetMap data, for cars, bicycles and walking, with turn restrictions, avoidances, alternatives and turn-by-turn guidance"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true
