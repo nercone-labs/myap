@@ -685,10 +685,10 @@ OSV-Scanner over `Cargo.lock` and `gradle/verification-metadata.xml` and CodeQL 
 GitHub's default setup cannot exclude paths). The crates are built into the application and never
 published, so they say `publish = false`; cargo-deny then needs no license of their own and lets
 the path dependencies between them leave out the version. `release.yml` runs
-for a tag `vMAJOR.MINOR.PATCH` that is pushed or a GitHub release that is published: it runs
-`test.yml`, writes the version into `Cargo.toml` and `app/build.gradle.kts` (`versionCode` is
-`MAJOR * 10000 + MINOR * 100 + PATCH`), builds the release APK, signs it and attaches it with
-`SHA256SUMS` to the release. The signing key comes from the secrets `ANDROID_KEYSTORE_BASE64`,
+for a tag `vMAJOR.MINOR.PATCH` that is pushed or a GitHub release that is published: it writes
+the version into `Cargo.toml` and `app/build.gradle.kts` (`versionCode` is
+`MAJOR * 10000 + MINOR * 100 + PATCH`), builds the release APK, runs `test.yml` on that Build, signs
+the APK, commits the version and attaches the APK with `SHA256SUMS` to the release. The signing key comes from the secrets `ANDROID_KEYSTORE_BASE64`,
 `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` and `ANDROID_KEY_PASSWORD`. Without
 the keystore the release fails rather than publish an unsigned APK.
 
